@@ -1,0 +1,231 @@
+Q1.
+package week2;
+
+import java.util.Scanner;
+
+public class RtoL {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        while(n>0) {
+            int digit = n % 10;
+            System.out.println(digit);
+            n = n / 10;
+        }
+    }
+}
+OUTPUT:
+4567
+7654
+
+Q2.
+package week2;
+
+    public class LtoR {
+        public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+            int n = sc.nextInt();   // input number
+
+            String str = Integer.toString(n); // convert to string
+            for (int i = 0; i < str.length(); i++) {
+                System.out.print(str.charAt(i) + " ");
+            }
+        }
+    }
+OUTPUT:
+1234
+1 2 3 4
+
+Q3.
+package week2;
+import java.util.Scanner;
+public class cou {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int count=0;
+        while(n>0){
+            n=n/10;
+            count++;
+        }
+        System.out.println(count);
+    }
+}
+OUTPUT:
+123
+3
+
+Q4.
+package week2;
+
+import java.util.Scanner;
+
+public class sum {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int sum=0;
+        while(n>0){
+            int digit=n%10;
+            sum=sum+digit;
+            n=n/10;
+        }
+        System.out.println(sum);
+    }
+}
+OUTPUT:
+345
+12
+
+Q5.
+package week2;
+
+import java.util.Scanner;
+
+public class arm {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int a,arm=0;
+        int d=n;
+        while(n>0) {
+            a = n % 10;
+            n = n / 10;
+            arm = arm + (a * a * a);
+        }
+            if(arm==d){
+                System.out.println("arm");
+            }
+            else{
+                System.out.println("not arm");
+            }
+    }
+}
+OUTPUT:
+153
+arm
+
+Q7.
+package week2;
+
+import java.util.Scanner;
+
+public class harshad {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int r,s=0,sum=0;
+        int temp=n;
+        while(n>0){
+            r=n%10;
+            s=s+r;
+            n=n/10;
+        }
+        if(temp%sum==0)
+            System.out.println("harshad number");
+        else
+            System.out.println("not harshad number");
+    }
+}
+OUTPUT:
+18
+harshad number
+
+Q10.
+package week2;
+
+import java.util.Scanner;
+
+public class rev {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int rev=0;
+        while(n>0){
+            int dig=n%10;
+            rev=rev*10+dig;
+            n=n/10;
+        }
+        System.out.println(rev);
+    }
+}
+OUTPUT:
+45678
+87654
+
+Q11.
+package week2;
+
+import java.util.Scanner;
+
+public class palin {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int rev=0,temp=n;
+        while(n>0){
+            int digit=n%10;
+            rev=rev*10+digit;
+            n=n/10;
+        }
+        System.out.println(rev);
+        if(temp==rev)
+            System.out.println("palindrome");
+        else
+            System.out.println("not palindrome");
+    }
+}
+OUTPUT:
+121
+palindrome
+
+Q12.
+package week2;
+
+import java.util.Scanner;
+
+public class strongno {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int fact=1,sum=0,temp=n;
+        while(n>0) {
+            int d = n % 10;
+            for (int i = 1; i <= d; i++)
+                fact = fact * i;
+            sum = sum + fact;
+            n = n / 10;
+            fact = 1;
+        }
+            if(sum==temp)
+                System.out.println("yes");
+            else
+                System.out.println("no");
+    }
+}
+OUTPUT:
+145
+yes
+
+Q19.
+package week2;
+
+import java.util.Scanner;
+
+public class product {
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int product=1;
+        while(n>0){
+            int dig=n%10;
+            product=product*dig;
+            n=n/10;
+        }
+        System.out.println(product);
+    }
+}
+OUTPUT:
+345
+60
+
